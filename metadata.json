@@ -1,0 +1,6 @@
+{
+  "name": "São José Futsal — Estúdio 3D de Patrocínio",
+  "description": "Pré-visualização 3D interativa da camisa oficial de Atleta de Linha do São José Futsal com 20 espaços de patrocínio em recorte pontilhado, upload de logotipos em tempo real e exportação em PNG.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
